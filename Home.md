@@ -7,7 +7,7 @@ This provides an area where I can set up vim in multiple computers( different lo
 - For Vim see [Downloading VIM](http://www.vim.org/download.php), 
 - Also need [Vundle](https://github.com/VundleVim/Vundle.vim) (click link ans see Quick Start Section ) which needs git and curl
 
-~~~ {.bash .numberLines}
+~~~bash start:1 
 $ git clone https://github.com/VundleVim/Vundle.vim.git ~/.vim/bundle/Vundle.vim
 ~~~
 ## Plugins
