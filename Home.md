@@ -16,7 +16,7 @@ $ git clone https://github.com/VundleVim/Vundle.vim.git ~/.vim/bundle/Vundle.vim
 Here is a links to the plugins used with links there development sites to provide a reference on their operation(but explore the vim :help for details)
 
 - [Vundle]() plugin management
-- [snipmate]() and [snippets]()
+- [snipmate](https://github.com/garbas/vim-snipmate/blob/master/README.md) and [snippets](https://github.com/honza/vim-snippets/blob/master/README.md) ah snipping = typewriter typing by itself
 - [tabular]()
 - [vim-indent-guides]()
 - [vim-airline]()
