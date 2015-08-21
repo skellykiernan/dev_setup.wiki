@@ -7,7 +7,7 @@ This provides an area where I can set up vim in multiple computers( different lo
 - For Vim see [Downloading VIM](http://www.vim.org/download.php)
 - Also need the following before starting Vim
     - [Vundle](https://github.com/VundleVim/Vundle.vim) (click link and see Quick Start Section ) which needs git and curl
-~~~ bash
+~~~bash
 $ git clone https://github.com/VundleVim/Vundle.vim.git ~/.vim/bundle/Vundle.vim
 ~~~
     - two further programs are also needed [ctags](http://ctags.sourceforge.net) and [the silver searcher](https://github.com/ggreer/the_silver_searcher) for the .vimrc first time
