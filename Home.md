@@ -1,7 +1,7 @@
 Welcome to the myvim wiki!
 # Overview
 
-This provides an area where I can set up vim in multiple computers( different locations) and have a common setup
+This provides an area where I can set up vim in multiple computers( different locations) and have a common setup, plus also to act as a reference on operating vim. 
 
 ## Download and install
 - For Vim see [Downloading VIM](http://www.vim.org/download.php)
@@ -13,9 +13,19 @@ $ git clone https://github.com/VundleVim/Vundle.vim.git ~/.vim/bundle/Vundle.vim
     - two further programs are also needed [ctags](http://ctags.sourceforge.net) and [the silver searcher](https://github.com/ggreer/the_silver_searcher) for the .vimrc first time
     - otherwise remove the "taglist" and "ag" Plugins from the .vimrc
 ## Plugins
+Here is a links to the plugins used with links there development sites to provide a reference on their operation(but explore the vim :help for details)
 
+- [Vundle]() plugin management
+- [snipmate]() and [snippets]()
+- [tabular]()
+- [vim-indent-guides]()
+- [vim-airline]()
+- [DirDiff.vim]()
+- [undotree]()
 
-## .vimrc
+## vim references
+
+-[vim graphical cheatsheet](http://www.viemu.com/a_vi_vim_graphical_cheat_sheet_tutorial.html) 
 
 ### Settings to make easier
 
