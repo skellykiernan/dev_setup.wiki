@@ -10,6 +10,8 @@ This provides an area where I can set up vim in multiple computers( different lo
 ~~~bash
 $ git clone https://github.com/VundleVim/Vundle.vim.git ~/.vim/bundle/Vundle.vim
 ~~~
+
+- even more needed
     - two further programs are also needed [ctags](http://ctags.sourceforge.net) and [the silver searcher](https://github.com/ggreer/the_silver_searcher) for the .vimrc first time
     - otherwise remove the "taglist" and "ag" Plugins from the .vimrc
 ## Plugins
