@@ -14,6 +14,7 @@ $ git clone https://github.com/VundleVim/Vundle.vim.git ~/.vim/bundle/Vundle.vim
 - even more needed
     - two further programs are also needed [ctags](http://ctags.sourceforge.net) and [the silver searcher](https://github.com/ggreer/the_silver_searcher) for the .vimrc first time
     - otherwise remove the "taglist" and "ag" Plugins from the .vimrc
+
 ## Plugins
 Here is a links to the plugins used with links there development sites to provide a reference on their operation(but explore the vim :help for details)
 
