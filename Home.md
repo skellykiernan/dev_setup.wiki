@@ -23,7 +23,7 @@ Here is a links to the plugins used with links there development sites to provid
 - [tabular]()
 - [vim-indent-guides]()
 - [vim-airline]()
-- [DirDiff.vim]()
+- [DirDiff.vim](https://github.com/will133/vim-dirdiff)
 - [undotree]()
 
 ## vim references
@@ -37,6 +37,6 @@ Here is a links to the plugins used with links there development sites to provid
 
 let mapleader="," "to make it easier to type
 
-"clean whitespace from vimcasts.org
-nnoremap <leader>cw :%s/\s\+$//e<CR>
+"remove trailing whitespace from vimcasts.org
+nnoremap <leader>tw :%s/\s\+$//e<CR>
 ~~~
