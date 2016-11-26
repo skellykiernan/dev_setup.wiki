@@ -20,11 +20,10 @@ Here is a links to the plugins used with links there development sites to provid
 
 - [Vundle]() plugin management
 - [snipmate](https://github.com/garbas/vim-snipmate/blob/master/README.md) and [snippets](https://github.com/honza/vim-snippets/blob/master/README.md) ah snipping = typewriter typing by itself
-- [tabular]()
-- [vim-indent-guides]()
-- [vim-airline]()
+- [tabular](https://github.com/godlygeek/tabular)
+- [vim-indent-guides](https://github.com/nathanaelkane/vim-indent-guides)
+- [vim-airline](https://github.com/vim-airline/vim-airline)
 - [DirDiff.vim](https://github.com/will133/vim-dirdiff)
-- [undotree]()
 
 ## vim references
 
