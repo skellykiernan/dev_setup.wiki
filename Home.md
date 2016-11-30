@@ -27,8 +27,8 @@ Here is a links to the plugins used with links there development sites to provid
 
 ## vim references
 
--[vim graphical cheatsheet](http://www.viemu.com/a_vi_vim_graphical_cheat_sheet_tutorial.html) 
--[vundle tip 7 tricks](https://github.com/VundleVim/Vundle.vim/wiki/Tips-and-Tricks)
+  -  [vim graphical cheatsheet](http://www.viemu.com/a_vi_vim_graphical_cheat_sheet_tutorial.html) 
+  -  [vundle tip 7 tricks](https://github.com/VundleVim/Vundle.vim/wiki/Tips-and-Tricks)
 
 ### Settings to make easier
 
