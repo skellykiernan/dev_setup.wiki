@@ -1,5 +1,3 @@
-# Vim
-
 The granddaddy vim ( well I use gvim mostly these days)
 
 ## Download and install
