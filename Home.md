@@ -4,7 +4,10 @@ Welcome to the command line wiki!
 
 This repositories stores the configuration of my command line related tools which allows me to have a common setup on multiple computers, plus also to act as a reference for operating the different tools. 
 
-[VIM](VIM)
+# List of Tools
+
+  - [VIM](VIM)
+
 # Tmux
 
    TBD
