@@ -1,9 +1,16 @@
-Welcome to the myvim wiki!
+Welcome to the command line wiki!
+
 # Overview
 
-This provides an area where I can set up vim in multiple computers( different locations) and have a common setup, plus also to act as a reference on operating vim. 
+This repositories stores the configuration of my command line related tools which allows me to have a common setup on multiple computers, plus also to act as a reference for operating the different tools. 
+
+
+# Vim
+
+The granddaddy vim ( well I use gvim mostly these days)
 
 ## Download and install
+
 - For Vim see [Downloading VIM](http://www.vim.org/download.php)
 - Also need the following before starting Vim
     - [Vundle](https://github.com/VundleVim/Vundle.vim) (click link and see Quick Start Section ) which needs git and curl
@@ -16,6 +23,7 @@ $ git clone https://github.com/VundleVim/Vundle.vim.git ~/.vim/bundle/Vundle.vim
     - otherwise remove the "taglist" and "ag" Plugins from the .vimrc
 
 ## Plugins
+
 Here is a links to the plugins used with links there development sites to provide a reference on their operation(but explore the vim :help for details)
 
 - [Vundle]() plugin management
@@ -40,3 +48,11 @@ let mapleader="," "to make it easier to type
 "remove trailing whitespace from vimcasts.org
 nnoremap <leader>tw :%s/\s\+$//e<CR>
 ~~~
+
+# Tmux
+
+   TBD
+
+# clang-format
+
+   TBD
