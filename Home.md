@@ -7,11 +7,5 @@ This repositories stores the configuration of my command line related tools whic
 # List of Tools
 
   - [VIM](VIM)
-
-# Tmux
-
-   TBD
-
-# clang-format
-
-   TBD
+  - Tmux: To be done
+  - clang-format: To be done
